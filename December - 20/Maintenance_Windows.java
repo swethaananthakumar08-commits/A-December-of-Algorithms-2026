@@ -23,7 +23,7 @@ public class Maintenance_Windows {
     }
     int sum=0;
     for(int[] x:res){
-        sum+=(x[1]-x[0])+1;
+        sum+=(long)(x[1]-x[0])+1;
     }
     System.out.print(res.size()+" "+sum);
     sc.close();
